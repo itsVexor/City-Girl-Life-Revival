@@ -65,3 +65,11 @@ header,footer,.project-info{position:relative;isolation:isolate;overflow:hidden}
  .hero .jenna{grid-column:1;}
  .hero .brunette{grid-column:2;}
 }
+
+/* V16 mobile only: explicit flow, no overlapping characters. */
+@media (max-width:700px){
+.hero{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;align-content:start;height:auto;min-height:0;gap:14px 0;padding:24px 4% 0;}
+.hero .hero-copy{order:0;flex:0 0 100%;width:100%;position:relative;align-self:auto;}
+.hero .person{order:1;position:relative;inset:auto;flex:0 0 48%;width:48%;max-width:48%;height:clamp(220px,70vw,350px);margin:0;object-fit:contain;object-position:bottom;align-self:flex-end;}
+.hero .jenna{order:1}.hero .brunette{order:2}
+}
