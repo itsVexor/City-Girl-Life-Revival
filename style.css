@@ -56,3 +56,12 @@ header,footer,.project-info{position:relative;isolation:isolate;overflow:hidden}
 .feature-preview,.feature-tiles article,.news,.progress,.social,.ribbon{position:relative;isolation:isolate;overflow:hidden}.feature-preview>.sequin-field,.feature-tiles article>.sequin-field,.news>.sequin-field,.progress>.sequin-field{opacity:.23}.social>.sequin-field,.ribbon>.sequin-field{opacity:.5}
 @media(max-width:700px){header{gap:5px;padding:6px 3%}header .tag{font-size:9px;padding:3px 8px}nav{width:100%;justify-content:center}nav a{flex:1;padding:9px 3px;white-space:nowrap}html{scroll-padding-top:155px}.hero{height:clamp(580px,150vw,700px)}.hero-copy{width:94%}.person{height:44%;max-width:45%}.news-wrap{margin:25px auto}.news-wrap>.news{padding:24px 6%}.project-stage{padding-bottom:260px}.project-person{height:250px}.section{scroll-margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.sequin-field,body::before,header::before{animation:none!important}}
+
+/* V15: mobile hero only — reserve a separate row for both characters. */
+@media (max-width:700px){
+ .hero{height:auto;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-items:end;justify-items:center;gap:12px 0;padding:24px 4% 0;}
+ .hero-copy{grid-column:1/-1;grid-row:1;width:100%;align-self:start;}
+ .hero .person{position:relative;inset:auto;grid-row:2;width:100%;max-width:100%;height:clamp(220px,58vw,350px);align-self:end;pointer-events:none;}
+ .hero .jenna{grid-column:1;}
+ .hero .brunette{grid-column:2;}
+}
