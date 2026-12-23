@@ -1,0 +1,1 @@
+Open index.html locally or upload this folder to GitHub Pages. Public promotional site only; no game build included. FluffyVerse and Suburbia links are pending verified URLs. Artwork previews are concepts, not gameplay.
